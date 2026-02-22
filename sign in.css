@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  background: #0f0f0f;
+}
+
+.left {
+  width: 50%;
+  background: #e9e9eb;
+  padding: 50px 60px;
+  border-top-right-radius: 150px;
+  position: relative;
+}
+
+.back {
+  width: 36px;
+  height: 36px;
+  background: #d7dce4;
+  border-radius: 50px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.back i {
+  font-size: 14px;
+  color: #000;
+}
+
+.logo {
+  position: absolute;
+  top: 58px;
+  left: 120px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+h1 {
+  margin-top: 40px;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid #d3d3d3;
+  background: #f7f7f7;
+  outline: none;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #b5b5b5;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper i {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #333;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.options a {
+  text-decoration: none;
+  color: #1e73ff;
+  font-weight: 500;
+}
+
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(90deg, #c300ff, #ff00aa);
+}
+
+.right {
+  width: 50%;
+  background: url("images/events\ hero\ img.jpeg")
+    no-repeat center center/cover;
+  position: relative;
+}
+
+.right::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}

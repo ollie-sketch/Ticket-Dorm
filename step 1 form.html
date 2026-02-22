@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 1: About Event</title>
+    <link rel="stylesheet" href="step 1 form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="modal-card">
+        <div class="dot-pattern"></div>
+
+        <div class="modal-body">
+            <header class="header">
+                <button class="back-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3182ce" stroke-width="2.5"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <div class="step-info">
+                    <span id="step-label">Step 1 of 3: About event</span>
+                    <div class="progress-bar"><div class="progress-fill"></div></div>
+                </div>
+            </header>
+
+            <section class="step-content active" id="step1">
+                <div class="input-group">
+                    <label>What type of event do you want to host?<span>*</span></label>
+                    <div class="pill-container">
+                        <button class="pill active">Party</button>
+                        <button class="pill">Comedy</button>
+                        <button class="pill">Concerts</button>
+                        <button class="pill">Health & Wellbeing</button>
+                        <button class="pill">Food & drinks</button>
+                        <button class="pill">Nightlife</button>
+                        <button class="pill">Sports & Fitness</button>
+                        <button class="pill">Religion</button>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>What’s the name of your event?<span>*</span></label>
+                    <p class="sub-label">This will be your event’s title.</p>
+                    <input type="text" placeholder="event title" class="text-input">
+                </div>
+
+                <div class="flex-row">
+                    <div class="input-group outline-box">
+                        <label class="floating">Date</label>
+                        <input type="text" value="07/07/2024" class="inline-input">
+                        <span class="icon">📅</span>
+                    </div>
+                    <div class="input-group outline-box">
+                        <label class="floating">Start time</label>
+                        <input type="text" value="11:00 PM" class="inline-input">
+                    </div>
+                    <div class="input-group outline-box">
+                        <label class="floating">Duration</label>
+                        <input type="text" value="6 hours" class="inline-input dotted-border">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Event cover photo</label>
+                    <p class="sub-label">Upload a cover photo for your event to attract attendees.</p>
+                    <div class="preview-img-container">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80" alt="Concert">
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <button class="btn-primary">Continue</button>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,440 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+body {
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+  background: #f4f4f4;
+  color: #111;
+}
+
+.navbar {
+  background: #0b0b0f;
+  padding: 10px 0;
+}
+
+.navmeun {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  /* gap: 5px; */
+}
+.navbar-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(90deg, #7b3ff2, #ff00aa);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.nav-center {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+.nav-center a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.help {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.arrow {
+  color: white;
+  font-size: 12px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 45px;
+}
+
+.signin {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid purple;
+  border-radius: 6px;
+}
+
+.signup {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  background: purple;
+  border-radius: 6px;
+}
+
+.hero {
+  position: relative;
+  height: 500px;
+  background-image: url("images/tickets\ on\ building.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(40, 0, 70, 0.65);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  max-width: 900px;
+}
+
+.hero-content h1 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: thistle;
+  width: 550px;
+  margin: auto;
+}
+
+.search-icon {
+  padding: 10px;
+  background-color: thistle;
+}
+
+.search-box input {
+  flex: 1;
+  background-color: thistle;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+.search-box button {
+  background: purple;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.about-page {
+  /* background:#eef1f5; */
+  padding: 60px 70px;
+  font-family: Arial, sans-serif;
+  /* color:#222; */
+}
+
+.about-container {
+  max-width: 1100px;
+  margin-bottom: 60px;
+}
+
+.about-container h2 {
+  font-size: 26px;
+  margin-bottom: 1px;
+}
+
+.about-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 35px;
+  margin-bottom: 15px;
+}
+
+.about-text-top {
+  flex: 1;
+}
+
+.about-text-top p {
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.about-image {
+  width: 420px;
+  flex-shrink: 0;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.about-bottom {
+  line-height: 1.7;
+  font-size: 15px;
+  max-width: 100%;
+}
+
+.offer-container {
+  max-width: 1100px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.offer-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.offer-image {
+  width: 100%;
+  max-width: 500px;
+  float: right;
+  margin-left: 35px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.offer-container h4 {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+.sell-info {
+  /* background:#f5f6f8; */
+  padding: 60px 0;
+}
+
+.sell-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.sell-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.sell-top-image {
+  width: 420px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.sell-top-text {
+  flex: 1;
+}
+
+.sell-top-text h4 {
+  margin-bottom: 6px;
+  margin-top: 12px;
+  font-size: 16px;
+  color: #111;
+}
+
+.sell-top-text p {
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.sell-title {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.sell-description {
+  color: #555;
+  margin-bottom: 35px;
+  max-width: 700px;
+  line-height: 1.6;
+}
+.sell-step-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.sell-step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.sell-step-text {
+  flex: 1;
+  max-width: 520px;
+}
+
+.sell-step-text h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.sell-step-text p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.sell-step-image {
+  width: 500px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.sell-step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.values {
+  text-align: center;
+  padding: 20px;
+  background: #eee;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.team {
+  background: #f9f9f9;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.member {
+  background: #fff;
+  text-align: center;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.member img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.member h4 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.member span {
+  font-size: 12px;
+  color: #777;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  padding: 50px 80px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.social {
+  margin-top: 15px;
+}
+
+.social i {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .about {
+    flex-direction: column;
+  }
+
+  .offer {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .step {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  section {
+    padding: 50px 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}

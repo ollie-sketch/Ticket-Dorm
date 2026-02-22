@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance</title>
+    <link rel="stylesheet" href="finance.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="top-nav">
+        <div class="logo">
+            <i class="fa-solid fa-ticket"></i>
+            TICKET DORM
+        </div>
+        <div class="top-right">
+            <i class="fa-regular fa-bell"></i>
+            <div class="user">
+                <i class="fa-regular fa-circle-user"></i>
+                Goodluck J.
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <ul>
+                <li>
+                    <a href="home.html">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a href="orders.html">
+                        <i class="fa-solid fa-receipt"></i> Orders
+                    </a>
+                </li>
+                <li>
+                    <a href="events.html">
+                        <i class="fa-solid fa-calendar"></i> Events
+                    </a>
+                </li>
+                <li class="active"><i class="fa-solid fa-wallet"></i> Finance</li>
+                <li>
+                    <a href="settings.html">
+                        <i class="fa-solid fa-gear"></i> Settings
+                    </a>
+                </li>
+                <li>
+                    <a href="help center.html">
+                        <i class="fa-regular fa-circle-question"></i> Help
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <main class="main">
+
+            <section class="finance-section">
+
+                <div class="finance-header">
+                    <h1>Finance</h1>
+                </div>
+
+                <div class="finance-title">
+                    <h2>Account Details</h2>
+                    <a href="#" class="edit-btn">Edit</a>
+                </div>
+
+                <form class="finance-form">
+
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" value="JOHN DOE" readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Bank Name</label>
+                        <input type="text" value="FIRST BANK" readonly>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Account Number</label>
+                        <input type="text" value="2973451419" readonly>
+                    </div>
+
+                </form>
+
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>

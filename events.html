@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketDorm - Events</title>
+    <link rel="stylesheet" href="events.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="top-nav">
+        <div class="logo">
+            <i class="fa-solid fa-ticket"></i>
+            TICKET DORM
+        </div>
+
+        <div class="top-right">
+            <i class="fa-regular fa-bell"></i>
+            <div class="user">
+                <i class="fa-regular fa-circle-user"></i>
+                Goodluck J.
+                <i class="fa-solid fa-chevron-down" style="font-size:12px;"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <ul>
+                <li>
+                    <a href="home.html">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                </li>
+                <li>
+                    <a href="orders.html">
+                        <i class="fa-solid fa-receipt"></i> Orders
+                    </a>
+                </li>
+                <li class="active"><i class="fa-solid fa-calendar"></i> Events</li>
+                <li>
+                    <a href="finance.html">
+                        <i class="fa-solid fa-wallet"></i> Finance
+                    </a>
+                </li>
+                <li>
+                    <a href="settings.html">
+                        <i class="fa-solid fa-gear"></i> Settings
+                    </a>
+                </li>
+                <li>
+                    <a href="help center.html">
+                        <i class="fa-regular fa-circle-question"></i> Help
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <h2>Events</h2>
+
+            <div class="top-controls">
+                <div class="left-controls">
+                    <div class="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search events">
+                    </div>
+                    <div class="filter">All events <i class="fa-solid fa-chevron-down"></i></div>
+                </div>
+
+                <button class="create-btn">Create Event</button>
+            </div>
+
+            <div class="table">
+                <div class="table-header">
+                    <div>Event</div>
+                    <div>Sold</div>
+                    <div>Total Revenue</div>
+                    <div>Status</div>
+                    <div></div>
+                </div>
+
+                <!-- ROW -->
+                <div class="table-row">
+                    <div class="event-info">
+                        <div class="date"><span>JUL</span>7</div>
+                        <div class="event-img"></div>
+                        <div class="event-text">
+                            Let's Flamingle
+                            <small>Cisco Xplore<br>Sunday, 7th July, 2024 at 11:00 PM</small>
+                        </div>
+                    </div>
+                    <div>
+                        150 / 150
+                        <div class="progress">
+                            <div style="width:100%"></div>
+                        </div>
+                    </div>
+                    <div>₦250,000</div>
+                    <div class="status">
+                        <div class="dot soldout"></div> Sold Out
+                    </div>
+                    <div class="more"><i class="fa-solid fa-ellipsis-vertical"></i></div>
+                </div>
+
+                <!-- Repeat rows -->
+                <div class="table-row">
+                    <div class="event-info">
+                        <div class="date"><span>JUL</span>7</div>
+                        <div class="event-img"></div>
+                        <div class="event-text">
+                            Let's Flamingle
+                            <small>Cisco Xplore<br>Sunday, 7th July, 2024 at 11:00 PM</small>
+                        </div>
+                    </div>
+                    <div>
+                        55 / 150
+                        <div class="progress">
+                            <div style="width:35%"></div>
+                        </div>
+                    </div>
+                    <div>₦110,000</div>
+                    <div class="status">
+                        <div class="dot onsale"></div> On sale
+                    </div>
+                    <div class="more"><i class="fa-solid fa-ellipsis-vertical"></i></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

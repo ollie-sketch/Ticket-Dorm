@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 2: Create Event</title>
+    <link rel="stylesheet" href="step 2 form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="decoration"></div>
+        <div class="content">
+            <div class="header">
+                <button class="back-btn"> &lt; </button>
+                <div class="step-container">
+                    <div class="step-text">Step 2 of 3: Create event</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Location</h2>
+            <p class="desc">Specify the event's location, whether it's a physical venue or an online event, to ensure
+                attendees know how to join.</p>
+            <div class="location-tabs">
+                <div class="tab active">📍 Venue</div>
+                <div class="tab">🎥 Online event</div>
+            </div>
+            <input type="text" class="search-input" placeholder="Location*">
+
+            <h2>Ticket price<span class="required">*</span></h2>
+            <p class="desc">Set a competitive price to attract a diverse audience.</p>
+            <input type="text" class="small-input" value="₦2,000.00">
+
+            <h2>Event capacity<span class="required">*</span></h2>
+            <p class="desc">Event capacity is the total number of tickets you're willing to sell.</p>
+            <div class="floating-group">
+                <span class="floating-label">Total capacity</span>
+                <input type="number" class="small-input" value="150">
+            </div>
+
+            <h2>About event</h2>
+            <p class="desc">Input the description of your event</p>
+            <textarea>Value</textarea>
+
+            <button class="btn-continue">Continue</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
